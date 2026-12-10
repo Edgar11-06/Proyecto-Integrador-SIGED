@@ -1,0 +1,61 @@
+SIGED - Ensayo HTTPS del panel y cambio de gestor
+2026-11-29T14:06:53.7484543-06:00
+Bases aisladas de SQL Server y PostgreSQL
+Comprobaciones satisfactorias: 56
+
+OK  Formulario HTTPS
+OK  El panel exige sesión
+OK  Credencial inválida y mensaje genérico
+OK  Administrador dirigido al panel
+OK  Cliente dirigido a la tienda
+OK  Catálogo conectado a la carga de SQL Server
+OK  Listado de categorías de SQL Server
+OK  El panel lista las 150 tablas en SQL Server
+OK  Listados de las 150 tablas disponibles en SQL Server ()
+OK  Cliente sin permiso para abrir el selector
+OK  Cliente sin permiso para cambiar el gestor
+OK  Alta por formulario genérico
+OK  Registro localizable en listado
+OK  Edición por formulario genérico
+OK  Edición y auditoría en detalle genérico
+OK  Baja lógica por formulario genérico
+OK  Alta de solicitud de compra
+OK  El servidor fuerza el estado BORRADOR
+OK  Alta de partida de una solicitud en borrador
+OK  La póliza contabilizada conserva consulta y auditoría sin baja directa
+OK  El servidor bloquea la baja directa de pólizas contabilizadas
+OK  Protección antifalsificación
+OK  Alta de categoría
+OK  Detalle con auditoría de creación
+OK  Código duplicado rechazado
+OK  Cliente sin autorización POST /admin/categorias
+OK  Cliente sin autorización POST /admin/categorias/16/editar
+OK  Cliente sin autorización POST /admin/categorias/16/baja
+OK  Cliente sin autorización GET en ruta directa
+OK  Edición de categoría
+OK  Edición obsoleta rechazada
+OK  Alta con categoría padre
+OK  Padre inexistente rechazado
+OK  Ciclo jerárquico rechazado
+OK  Baja bloqueada por subcategoría activa
+OK  Baja bloqueada por producto activo
+OK  Baja lógica de categoría
+OK  Registro visible entre las categorías inactivas
+OK  SQL conserva la fila, el actor y el instante de baja
+OK  Repetir la baja conserva su instante original
+OK  La sesión queda revocada incluso si se vuelve a enviar la cookie
+OK  Contraseña errónea conserva SQL Server
+OK  Cambio inmediato a PostgreSQL con sesión administradora
+OK  El cambio invalida sesiones del origen
+OK  Catálogo leído desde PostgreSQL
+OK  A14 leído desde PostgreSQL
+OK  El panel lista las 150 tablas en PostgreSQL
+OK  Listados de las 150 tablas disponibles en PostgreSQL ()
+OK  Alta A14 en PostgreSQL
+OK  Alta por formulario genérico
+OK  Registro localizable en listado
+OK  Edición por formulario genérico
+OK  Edición y auditoría en detalle genérico
+OK  Baja lógica por formulario genérico
+OK  Retorno inmediato a SQL Server
+OK  Cada motor conserva sus registros

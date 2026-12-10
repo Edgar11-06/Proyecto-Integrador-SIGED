@@ -1,0 +1,36 @@
+SIGED - Ensayo de registro y acceso de clientes
+2026-11-29T17:34:16.4560438-06:00
+SQL Server y PostgreSQL de ensayo
+Comprobaciones satisfactorias: 31
+
+OK  Formulario HTTPS
+OK  El login muestra los dos flujos
+OK  El administrador inicia sesión para el ensayo
+OK  Registro público en SQL Server
+OK  El registro por correo existente no crea otro perfil
+OK  Cuenta nueva inicia sesión en SQL Server
+OK  La cuenta nueva solo tiene acceso de cliente en SQL Server
+OK  Alta administrativa de ficha en SQL Server
+OK  Ficha existente localizada en SQL Server
+OK  Solo el administrador abre acceso web en SQL Server
+OK  Se exige verificar la identidad en SQL Server
+OK  El código se muestra una sola vez en SQL Server
+OK  La ficha existente activa su cuenta en SQL Server
+OK  El código consumido se rechaza en SQL Server
+OK  La ficha existente inicia sesión en SQL Server
+OK  El acceso conserva el ID existente y persiste un verificador PBKDF2
+OK  El administrador puede recuperar una cuenta ya activa
+OK  El restablecimiento revoca la sesión anterior
+OK  La contraseña anterior se rechaza y la nueva funciona
+OK  El administrador cambia a PostgreSQL
+OK  Registro público en PostgreSQL
+OK  Cuenta nueva inicia sesión en PostgreSQL
+OK  La cuenta nueva solo tiene acceso de cliente en PostgreSQL
+OK  Alta administrativa de ficha en PostgreSQL
+OK  Ficha existente localizada en PostgreSQL
+OK  Solo el administrador abre acceso web en PostgreSQL
+OK  Se exige verificar la identidad en PostgreSQL
+OK  El código se muestra una sola vez en PostgreSQL
+OK  La ficha existente activa su cuenta en PostgreSQL
+OK  El código consumido se rechaza en PostgreSQL
+OK  La ficha existente inicia sesión en PostgreSQL

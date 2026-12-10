@@ -1,0 +1,151 @@
+﻿id,integrante,submodulo,tabla,tipo,funcion
+A01,1,Clientes y cuentas,clientes,E,Compradores
+A02,1,Clientes y cuentas,direcciones_cliente,E,Domicilios de entrega y facturación
+A03,1,Clientes y cuentas,contactos_cliente,E,Medios de contacto
+A04,1,Clientes y cuentas,segmentos_cliente,C,Clasificación comercial
+A05,1,Clientes y cuentas,clientes_segmentos,R,Asignación de segmentos
+A06,1,Clientes y cuentas,cuentas_cliente,E,Cuentas comerciales
+A07,1,Clientes y cuentas,consentimientos_cliente,H,Autorizaciones de privacidad
+A08,1,Clientes y cuentas,solicitudes_datos_personales,T,Solicitudes ARCO
+A09,1,Clientes y cuentas,metodos_pago_cliente,E,Referencias tokenizadas
+A10,1,Clientes y cuentas,preferencias_cliente,E,Preferencias de comunicación y compra
+A11,1,Productos y precios,productos,E,Mercancías
+A12,1,Productos y precios,variantes_producto,E,Presentaciones y SKU
+A13,1,Productos y precios,marcas,C,Marcas comerciales
+A14,1,Productos y precios,categorias_producto,C,Clasificación jerárquica
+A15,1,Productos y precios,atributos_producto,C,Definiciones de atributos
+A16,1,Productos y precios,valores_atributo,E,Valores permitidos
+A17,1,Productos y precios,variantes_atributos,R,Asignación de atributos
+A18,1,Productos y precios,imagenes_producto,E,Recursos visuales
+A19,1,Productos y precios,listas_precio,E,Políticas y vigencias
+A20,1,Productos y precios,precios_producto,R,Precios por variante y lista
+A21,1,Ventas físicas,terminales_venta,E,Cajas por sucursal
+A22,1,Ventas físicas,sesiones_caja,T,Apertura y cierre
+A23,1,Ventas físicas,ventas,T,Ventas de ambos canales
+A24,1,Ventas físicas,detalles_venta,T,Artículos y precios vendidos
+A25,1,Ventas físicas,pagos_venta,T,Pagos asociados
+A26,1,Ventas físicas,metodos_pago,C,Tipos de pago
+A27,1,Ventas físicas,movimientos_caja,T,Entradas y salidas
+A28,1,Ventas físicas,cortes_caja,T,Conciliaciones de caja
+A29,1,Ventas físicas,comprobantes_venta,T,Comprobantes simulados
+A30,1,Ventas físicas,historial_estado_venta,H,Cambios de estado
+A31,1,Comercio electrónico,carritos_compra,E,Carritos digitales
+A32,1,Comercio electrónico,articulos_carrito,R,Productos seleccionados
+A33,1,Comercio electrónico,pedidos_online,T,Solicitudes de compra
+A34,1,Comercio electrónico,detalles_pedido,T,Partidas de pedidos
+A35,1,Comercio electrónico,historial_estado_pedido,H,Seguimiento de pedidos
+A36,1,Comercio electrónico,reservas_producto,T,Reservas temporales
+A37,1,Comercio electrónico,detalles_reserva,T,Cantidades reservadas
+A38,1,Comercio electrónico,transacciones_pago,T,Pasarela simulada
+A39,1,Comercio electrónico,resenas_producto,T,Opiniones
+A40,1,Comercio electrónico,listas_deseos,R,Productos guardados
+A41,1,Promociones y posventa,promociones,E,Ofertas y vigencias
+A42,1,Promociones y posventa,reglas_promocion,E,Condiciones de descuentos
+A43,1,Promociones y posventa,productos_promocion,R,Mercancías participantes
+A44,1,Promociones y posventa,cupones,E,Códigos promocionales
+A45,1,Promociones y posventa,redenciones_cupon,T,Uso de cupones
+A46,1,Promociones y posventa,devoluciones_venta,T,Solicitudes de devolución
+A47,1,Promociones y posventa,detalles_devolucion,T,Mercancías devueltas
+A48,1,Promociones y posventa,reembolsos,T,Restitución de pagos
+A49,1,Promociones y posventa,programas_fidelizacion,E,Planes de recompensas
+A50,1,Promociones y posventa,movimientos_puntos,T,Acumulación y canje
+B01,2,Proveedores,proveedores,E,Empresas suministradoras
+B02,2,Proveedores,contactos_proveedor,E,Representantes
+B03,2,Proveedores,direcciones_proveedor,E,Domicilios
+B04,2,Proveedores,contratos_proveedor,E,Acuerdos de suministro
+B05,2,Proveedores,productos_proveedor,R,Mercancías ofrecidas
+B06,2,Proveedores,cotizaciones_proveedor,T,Propuestas económicas
+B07,2,Proveedores,detalles_cotizacion_proveedor,T,Partidas cotizadas
+B08,2,Proveedores,evaluaciones_proveedor,H,Desempeño
+B09,2,Proveedores,documentos_proveedor,E,Documentación
+B10,2,Proveedores,condiciones_comerciales_proveedor,E,Condiciones de suministro y pago
+B11,2,Compras y recepción,solicitudes_compra,T,Requerimientos
+B12,2,Compras y recepción,detalles_solicitud_compra,T,Mercancías solicitadas
+B13,2,Compras y recepción,ordenes_compra,T,Órdenes a proveedores
+B14,2,Compras y recepción,detalles_orden_compra,T,Partidas y costos
+B15,2,Compras y recepción,aprobaciones_compra,T,Autorizaciones
+B16,2,Compras y recepción,recepciones_compra,T,Entradas recibidas
+B17,2,Compras y recepción,detalles_recepcion,T,Cantidades por partida
+B18,2,Compras y recepción,partidas_factura_proveedor,T,Renglones facturados con cantidades y precios
+B19,2,Compras y recepción,facturas_proveedor,T,Documentos de cobro
+B20,2,Compras y recepción,conciliaciones_factura_compra,R,Correspondencia factura compra
+B21,2,Almacenes e inventarios,almacenes,E,Instalaciones
+B22,2,Almacenes e inventarios,zonas_almacen,E,Divisiones internas
+B23,2,Almacenes e inventarios,ubicaciones_almacen,E,Posiciones
+B24,2,Almacenes e inventarios,existencias_inventario,R,Saldos por ubicación y variante
+B25,2,Almacenes e inventarios,lotes_inventario,E,Lotes recibidos
+B26,2,Almacenes e inventarios,movimientos_inventario,T,Entradas y salidas
+B27,2,Almacenes e inventarios,detalles_movimiento_inventario,T,Cantidades afectadas
+B28,2,Almacenes e inventarios,conteos_fisicos,T,Sesiones de conteo
+B29,2,Almacenes e inventarios,detalles_conteo_fisico,T,Resultados por mercancía
+B30,2,Almacenes e inventarios,ajustes_inventario,T,Correcciones autorizadas
+B31,2,Distribución y transporte,transferencias_inventario,T,Traslados
+B32,2,Distribución y transporte,detalles_transferencia,T,Mercancías trasladadas
+B33,2,Distribución y transporte,envios,T,Despachos
+B34,2,Distribución y transporte,paquetes_envio,E,Bultos
+B35,2,Distribución y transporte,rutas_distribucion,E,Trayectos
+B36,2,Distribución y transporte,paradas_ruta,E,Destinos
+B37,2,Distribución y transporte,vehiculos,E,Unidades de transporte
+B38,2,Distribución y transporte,conductores,E,Personal habilitado
+B39,2,Distribución y transporte,asignaciones_transporte,R,Vehículos y conductores asignados
+B40,2,Distribución y transporte,seguimientos_envio,H,Eventos de traslado e intentos de entrega por paquete
+B41,2,Calidad y reposición,inspecciones_calidad,T,Revisiones
+B42,2,Calidad y reposición,detalles_inspeccion,T,Resultados por artículo
+B43,2,Calidad y reposición,incidencias_inventario,T,"Anomalías de recepción, conteo, almacén, calidad y tránsito"
+B44,2,Calidad y reposición,mermas_inventario,T,Pérdidas
+B45,2,Calidad y reposición,devoluciones_proveedor,T,Retornos al proveedor
+B46,2,Calidad y reposición,detalles_devolucion_proveedor,T,Artículos retornados
+B47,2,Calidad y reposición,ordenes_reposicion,T,Instrucciones de reabastecimiento
+B48,2,Calidad y reposición,detalles_reposicion,T,Cantidades requeridas
+B49,2,Calidad y reposición,mantenimientos_almacen,T,Intervenciones
+B50,2,Calidad y reposición,partidas_paquete,R,Cantidad de cada partida del pedido incluida en un paquete
+C01,3,Organización empresarial,sucursales,E,Establecimientos
+C02,3,Organización empresarial,departamentos_organizacionales,C,Divisiones administrativas
+C03,3,Organización empresarial,areas_sucursal,R,Áreas por sucursal
+C04,3,Organización empresarial,puestos_trabajo,C,Puestos
+C05,3,Organización empresarial,asignaciones_puesto,H,Historial laboral
+C06,3,Organización empresarial,horarios_sucursal,E,Horarios operativos
+C07,3,Organización empresarial,calendarios_operativos,E,Fechas operativas
+C08,3,Organización empresarial,centros_costo,E,Unidades presupuestales
+C09,3,Organización empresarial,asignaciones_centro_costo,R,Distribución de centros
+C10,3,Organización empresarial,activos_sucursal,E,Bienes e infraestructura
+C11,3,Recursos humanos,empleados,E,Personal
+C12,3,Recursos humanos,contratos_laborales,E,Contratación
+C13,3,Recursos humanos,turnos_empleado,T,Jornadas
+C14,3,Recursos humanos,asistencias,T,Entradas y salidas
+C15,3,Recursos humanos,ausencias,T,Incidencias
+C16,3,Recursos humanos,solicitudes_vacaciones,T,Permisos
+C17,3,Recursos humanos,periodos_nomina,E,Periodos de cálculo
+C18,3,Recursos humanos,recibos_nomina,T,Remuneraciones
+C19,3,Recursos humanos,conceptos_nomina,C,Percepciones y deducciones
+C20,3,Recursos humanos,detalles_recibo_nomina,T,Importes por concepto
+C21,3,Finanzas y contabilidad,cuentas_contables,E,Plan de cuentas
+C22,3,Finanzas y contabilidad,polizas_contables,T,Asientos
+C23,3,Finanzas y contabilidad,movimientos_poliza,T,Cargos y abonos
+C24,3,Finanzas y contabilidad,periodos_contables,E,Periodos financieros
+C25,3,Finanzas y contabilidad,cuentas_bancarias_empresa,E,Cuentas simuladas
+C26,3,Finanzas y contabilidad,movimientos_bancarios,T,Operaciones simuladas
+C27,3,Finanzas y contabilidad,cuentas_por_pagar,T,Obligaciones
+C28,3,Finanzas y contabilidad,cuentas_por_cobrar,T,Derechos de cobro
+C29,3,Finanzas y contabilidad,presupuestos,E,Planes financieros
+C30,3,Finanzas y contabilidad,partidas_presupuesto,T,Importes asignados
+C31,3,Seguridad y acceso,usuarios,E,Identidades
+C32,3,Seguridad y acceso,roles,C,Perfiles
+C33,3,Seguridad y acceso,permisos,C,Operaciones autorizables
+C34,3,Seguridad y acceso,usuarios_roles,R,Asignación de roles
+C35,3,Seguridad y acceso,roles_permisos,R,Permisos por rol
+C36,3,Seguridad y acceso,sesiones_usuario,T,Sesiones
+C37,3,Seguridad y acceso,intentos_acceso,H,Intentos de autenticación
+C38,3,Seguridad y acceso,factores_autenticacion,E,Factores adicionales
+C39,3,Seguridad y acceso,tokens_recuperacion,T,Recuperación de acceso
+C40,3,Seguridad y acceso,bitacoras_acceso,H,Acceso a recursos
+C41,3,Auditoría y control administrativo,eventos_auditoria,H,Acciones auditables
+C42,3,Auditoría y control administrativo,cambios_datos_auditados,H,Cambios de registros
+C43,3,Auditoría y control administrativo,solicitudes_autorizacion,T,Solicitudes administrativas
+C44,3,Auditoría y control administrativo,aprobaciones_administrativas,T,Resoluciones
+C45,3,Auditoría y control administrativo,documentos_corporativos,E,Documentación
+C46,3,Auditoría y control administrativo,versiones_documento,H,Historial documental
+C47,3,Auditoría y control administrativo,incidentes_seguridad,T,Incidentes
+C48,3,Auditoría y control administrativo,acciones_correctivas,T,Medidas de atención
+C49,3,Auditoría y control administrativo,notificaciones_sistema,T,Avisos
+C50,3,Auditoría y control administrativo,destinatarios_notificacion,R,Receptores

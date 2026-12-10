@@ -1,0 +1,128 @@
+[
+  {
+    "consulta": "Q01",
+    "columnas": 6,
+    "filas_sqlserver": 5,
+    "filas_postgresql": 5,
+    "filas_cotejadas": 5,
+    "valores_iguales": true,
+    "mismo_orden": true,
+    "filas_adicionales_sqlserver": [],
+    "diferencias_sqlserver": [],
+    "diferencias_postgresql": []
+  },
+  {
+    "consulta": "Q02",
+    "columnas": 3,
+    "filas_sqlserver": 6,
+    "filas_postgresql": 5,
+    "filas_cotejadas": 5,
+    "valores_iguales": true,
+    "mismo_orden": true,
+    "filas_adicionales_sqlserver": [
+      [
+        "WEB-CLIENTE-DEMO",
+        "Cliente de demostración web",
+        "0"
+      ]
+    ],
+    "diferencias_sqlserver": [],
+    "diferencias_postgresql": []
+  },
+  {
+    "consulta": "Q03",
+    "columnas": 5,
+    "filas_sqlserver": 5,
+    "filas_postgresql": 5,
+    "filas_cotejadas": 5,
+    "valores_iguales": true,
+    "mismo_orden": true,
+    "filas_adicionales_sqlserver": [],
+    "diferencias_sqlserver": [],
+    "diferencias_postgresql": []
+  },
+  {
+    "consulta": "Q04",
+    "columnas": 5,
+    "filas_sqlserver": 5,
+    "filas_postgresql": 5,
+    "filas_cotejadas": 5,
+    "valores_iguales": true,
+    "mismo_orden": true,
+    "filas_adicionales_sqlserver": [],
+    "diferencias_sqlserver": [],
+    "diferencias_postgresql": []
+  },
+  {
+    "consulta": "Q05",
+    "columnas": 7,
+    "filas_sqlserver": 5,
+    "filas_postgresql": 5,
+    "filas_cotejadas": 5,
+    "valores_iguales": true,
+    "mismo_orden": true,
+    "filas_adicionales_sqlserver": [],
+    "diferencias_sqlserver": [],
+    "diferencias_postgresql": []
+  },
+  {
+    "consulta": "Q06",
+    "columnas": 4,
+    "filas_sqlserver": 10,
+    "filas_postgresql": 10,
+    "filas_cotejadas": 10,
+    "valores_iguales": true,
+    "mismo_orden": true,
+    "filas_adicionales_sqlserver": [],
+    "diferencias_sqlserver": [],
+    "diferencias_postgresql": []
+  },
+  {
+    "consulta": "Q07",
+    "columnas": 6,
+    "filas_sqlserver": 5,
+    "filas_postgresql": 5,
+    "filas_cotejadas": 5,
+    "valores_iguales": true,
+    "mismo_orden": true,
+    "filas_adicionales_sqlserver": [],
+    "diferencias_sqlserver": [],
+    "diferencias_postgresql": []
+  },
+  {
+    "consulta": "Q08",
+    "columnas": 7,
+    "filas_sqlserver": 5,
+    "filas_postgresql": 5,
+    "filas_cotejadas": 5,
+    "valores_iguales": true,
+    "mismo_orden": true,
+    "filas_adicionales_sqlserver": [],
+    "diferencias_sqlserver": [],
+    "diferencias_postgresql": []
+  },
+  {
+    "consulta": "Q09",
+    "columnas": 4,
+    "filas_sqlserver": 2,
+    "filas_postgresql": 2,
+    "filas_cotejadas": 2,
+    "valores_iguales": true,
+    "mismo_orden": true,
+    "filas_adicionales_sqlserver": [],
+    "diferencias_sqlserver": [],
+    "diferencias_postgresql": []
+  },
+  {
+    "consulta": "Q10",
+    "columnas": 5,
+    "filas_sqlserver": 5,
+    "filas_postgresql": 5,
+    "filas_cotejadas": 5,
+    "valores_iguales": true,
+    "mismo_orden": true,
+    "filas_adicionales_sqlserver": [],
+    "diferencias_sqlserver": [],
+    "diferencias_postgresql": []
+  }
+]

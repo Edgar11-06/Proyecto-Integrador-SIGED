@@ -1,0 +1,9 @@
+SIGED - Verificación de la estructura MVC por tabla
+Fecha local: 29 de noviembre de 2026
+Inventario validado: 150 tablas (50 por integrante).
+Archivos específicos: 150 modelos, 150 controladores y 150 carpetas de vistas.
+Metadatos del ensamblado Debug: 149 modelos y 149 controladores nuevos, más el MVC original de A14.
+449 vistas de página compiladas en el ámbito verificado; 447 corresponden a los 149 módulos nuevos.
+Compilación Debug y Release: 0 errores y 0 advertencias.
+Arranque de ambas compilaciones bloqueado por Control de aplicaciones de Windows (0x800711C7, evento 3077).
+La nueva verificación HTTP por cada controlador queda pendiente de un entorno autorizado.
